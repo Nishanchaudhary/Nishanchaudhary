@@ -1,4 +1,4 @@
-<img align="right" alt="Coding" width="100%" src="https://www.digitaladlectio.com/wp-content/uploads/2020/04/New-PNC-Animated-Banners.gif">
+<img align="right" alt="Coding" width="100%" src="">
 <h1 align="center">Hi 👋, I'm Nishan Kumar Chaudhary</h1>
 <h3 align="center">Motivated junior Django developer with hands-on experience building
 REST APIs, full-stack web applications, and dynamic front-end
