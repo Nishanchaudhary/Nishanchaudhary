@@ -1,6 +1,6 @@
 <img align="right" alt="Coding" width="100%" src="nishan_banner.jpg">
 <h1 align="center">Hi 👋, I'm Nishan Kumar Chaudhary</h1>
-<h3 align="center">Motivated junior Django developer with hands-on experience building
+<h3 align="center">Motivated Django developer with hands-on experience building
 REST APIs, full-stack web applications, and dynamic front-end
 interfaces using Django. Eager to contribute to collaborative projects
 that solve real-world problems. Known for delivering high-quality
